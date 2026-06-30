@@ -1,4 +1,7 @@
 # sprint4-tripleten
+
+link para acesso ao projeto: https://sprint4-tripleten.onrender.com/
+
 Projeto final da sprint 4 do MBA em Ciências de dados e Inteligência Artificial da TripleTen
 
 O projeto tem como objetivo fazer a implementação de um app online. Usarei o GitHub, o Streamlit e o Render para ajudar na construção do app.
